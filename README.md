@@ -2,7 +2,6 @@
 
 A free online typewriter that runs entirely in your browser. Write on vintage A4 paper with real typewriter fonts, ink colors, key sounds, and Bangla phonetic typing. No sign-up, no backend, no tracking.
 
-**Live site: https://rifat440.github.io/typewriter/**
 
 ## Features
 
